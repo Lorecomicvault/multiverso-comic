@@ -9971,5 +9971,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_19_marvel_ruins_universo_maldito",
+    "title": "Marvel Ruins: ¡El Universo Más Perturbador Donde Todo Salió Horriblemente Mal! ☢️💀🕷️",
+    "description": "Ruins #1 (Warren Ellis): La realidad más oscura y realista donde la radiación gamma no dio poderes, sino cáncer mortal y horror absoluto.",
+    "hashtags": "#MarvelRuins #MarvelComics #Terror #SpiderMan #Wolverine #Comics #Reels",
+    "video_file": "scheduled_queue/019_fc_marvel_ruins_universo_maldito/video.mp4",
+    "timestamp": "2026-11-28 18:06:39",
+    "social_links": {
+      "facebook": "1508371415690539",
+      "instagram": "https://www.instagram.com/reel/DgS25bYgcw5/",
+      "tiktok": "6b0b181bc2c05b6cf48e81dc",
+      "youtube": "6b0b182b1a50ad40505701fb"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
