@@ -10083,5 +10083,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_26_books_of_doom_6_conquista_latveria",
+    "title": "Books of Doom #6: ¡El Día que Victor Von Doom Derrocó al Tirano y Tomó Latveria! 👑🏰⚡",
+    "description": "Books of Doom #6 (Ed Brubaker): La sangrienta rebelión con la que Victor regresó a su patria para derrocar al barón tirano y mostrar su verdadero rostro.",
+    "hashtags": "#DoctorDoom #BooksOfDoom #Latveria #MarvelComics #Villanos #Comics #Reels",
+    "video_file": "scheduled_queue/026_fc_books_of_doom_6_conquista_latveria/video.mp4",
+    "timestamp": "2026-11-29 21:07:44",
+    "social_links": {
+      "facebook": "1106804912405356",
+      "instagram": "https://www.instagram.com/reel/DgVwa8zB31c/",
+      "tiktok": "6b0c940fccd88670282dee26",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
