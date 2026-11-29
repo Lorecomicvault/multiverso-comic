@@ -10051,5 +10051,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_24_planet_hulk_95_hulk_vs_silver_surfer",
+    "title": "Planet Hulk #95: ¡Silver Surfer Cayó Esclavo y Hulk Casi Lo Mata a Golpes! 💚🛸💥",
+    "description": "Incredible Hulk #95 (Planet Hulk): Debilitado por un disco de obediencia, Silver Surfer fue obligado a enfrentar al Cicatriz Verde en el coliseo de Sakaar.",
+    "hashtags": "#PlanetHulk #Hulk #SilverSurfer #MarvelComics #Sakaar #Comics #Reels",
+    "video_file": "scheduled_queue/024_fc_planet_hulk_95_hulk_vs_silver_surfer/video.mp4",
+    "timestamp": "2026-11-29 14:07:16",
+    "social_links": {
+      "facebook": "978348158392836",
+      "instagram": "https://www.instagram.com/reel/DgVATtSzhx1/",
+      "tiktok": "6b0c3181fdca5b4894d35e92",
+      "youtube": "6b0c3191f3fb62025639060c"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
