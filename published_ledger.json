@@ -10003,5 +10003,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_21_secret_wars_9_pantera_guantelete_doom",
+    "title": "Secret Wars #9: ¡Black Panther Empuñó el Guantelete del Infinito Contra Dios Doom! 🐾💎👑",
+    "description": "Secret Wars #9 (Jonathan Hickman): T'Challa desafía al omnipotente Dios Emperador Doom con el Guantelete del Infinito en la batalla final.",
+    "hashtags": "#BlackPanther #DoctorDoom #SecretWars #GuanteleteDelInfinito #MarvelComics #Reels",
+    "video_file": "scheduled_queue/021_fc_secret_wars_9_pantera_guantelete_doom/video.mp4",
+    "timestamp": "2026-11-29 00:05:50",
+    "social_links": {
+      "facebook": "1508432548102369",
+      "instagram": "https://www.instagram.com/reel/DgTf-8_BBGu/",
+      "tiktok": "6b0b6c4fc2c05b6cf4b1e607",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
