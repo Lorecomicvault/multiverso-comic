@@ -10179,5 +10179,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_32_annihilation_nova_arranca_annihilus",
+    "title": "Annihilation #6: ¡Nova Metió la Mano por la Boca de Annihilus y lo Destrozó! 💥🐛🌌",
+    "description": "Annihilation #6 (Keith Giffen): El brutal duelo final donde Richard Rider arrancó las entrañas de Annihilus desde adentro.",
+    "hashtags": "#Nova #Annihilus #Annihilation #MarvelComics #RichardRider #Comics #Reels",
+    "video_file": "scheduled_queue/032_fc_annihilation_nova_arranca_annihilus/video.mp4",
+    "timestamp": "2026-11-30 21:08:02",
+    "social_links": {
+      "facebook": "1629030018439506",
+      "instagram": "https://www.instagram.com/reel/DgYVPjUhHoF/",
+      "tiktok": "6b0de59d5e19fb965a1fecc0",
+      "youtube": "6b0de5ae2128b55f6724b607"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
