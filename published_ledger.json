@@ -10211,5 +10211,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_34_books_of_doom_1_cynthia_pacto_mefisto",
+    "title": "Books of Doom #1: ¡El Pacto Maldito de Su Madre Que Condenó a Doctor Doom! 🔮🔥👑",
+    "description": "Books of Doom #1 (Ed Brubaker & Pablo Raimondi): La tragedia de Cynthia Von Doom y el juramento eterno de Victor por rescatar su alma.",
+    "hashtags": "#DoctorDoom #BooksOfDoom #Mephisto #Latveria #MarvelComics #Comics #Reels",
+    "video_file": "scheduled_queue/034_fc_books_of_doom_1_cynthia_pacto_mefisto/video.mp4",
+    "timestamp": "2026-12-01 07:07:03",
+    "social_links": {
+      "facebook": "1134873649451005",
+      "instagram": "https://www.instagram.com/reel/DgZZz63hvkP/",
+      "tiktok": "6b0e7205cf30ce2bf04d09a0",
+      "youtube": "6b0e721610c83b182a9eadde"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
