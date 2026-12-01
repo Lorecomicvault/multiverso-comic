@@ -10195,5 +10195,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_33_king_in_black_sentry_knull_valhalla",
+    "title": "King in Black: ¡Knull Partió en Dos a Sentry y Un Celestial Robó Su Alma! 🌑⚡💀",
+    "description": "King in Black #1 y King in Black: Return of the Valkyries: La humillante muerte de Sentry ante Knull y el destino maldito de su alma.",
+    "hashtags": "#Sentry #Knull #KingInBlack #Valkyrie #MarvelComics #Venom #Comics #Reels",
+    "video_file": "scheduled_queue/033_fc_king_in_black_sentry_knull_valhalla/video.mp4",
+    "timestamp": "2026-12-01 00:06:09",
+    "social_links": {
+      "facebook": "1842410173432164",
+      "instagram": "https://www.instagram.com/reel/DgYppOnJEue/",
+      "tiktok": "6b0e0f602a8bcb254018d092",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
