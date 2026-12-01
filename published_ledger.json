@@ -10227,5 +10227,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_35_secret_wars_7_rebelion_zombis_thanos",
+    "title": "Secret Wars #7: ¡Black Panther Desató un Ejército de Zombis Contra Doom! 🐾🧟‍♂️🔥",
+    "description": "Secret Wars #6 y #7 (Jonathan Hickman & Esad Ribic): La guerra total contra Dios Emperador Doom y el épico regreso de T'Challa con los muertos.",
+    "hashtags": "#SecretWars #BlackPanther #DoctorDoom #MarvelZombies #MarvelComics #Reels",
+    "video_file": "scheduled_queue/035_fc_secret_wars_7_rebelion_zombis_thanos/video.mp4",
+    "timestamp": "2026-12-01 10:06:26",
+    "social_links": {
+      "facebook": "1834084124527462",
+      "instagram": "https://www.instagram.com/reel/DgZuT4GOlLu/",
+      "tiktok": "6b0e9c123bd958f56652bd41",
+      "youtube": "6b0e9c2129cd78e84c5eb625"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
