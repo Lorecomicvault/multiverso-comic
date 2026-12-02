@@ -10323,5 +10323,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_41_v1_superior_spiderman_mandibula",
+    "title": "¡Spider-Man Siempre se Contuvo! El Golpe que le Arrancó la Mandíbula a Escorpión 🕷️💥",
+    "description": "Top #1 Viral (439K views) en FilmCraft 60fps: ¿Sabías que Spider-Man siempre usó una mínima fracción de su fuerza? Cuando Otto Octavius tomó su cuerpo, le arrancó la mandíbula al Escorpión.",
+    "hashtags": "#SpiderMan #SuperiorSpiderMan #OttoOctavius #Escorpion #MarvelComics #Reels",
+    "video_file": "scheduled_queue/041_fc_v1_superior_spiderman_mandibula/video.mp4",
+    "timestamp": "2026-12-02 10:06:58",
+    "social_links": {
+      "facebook": "1471971771058501",
+      "instagram": "https://www.instagram.com/reel/DgcTL17Bwb_/",
+      "tiktok": "6b0fedb19081ee1211d6f076",
+      "youtube": "6b0fedc1bdc1303b911b977e"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
