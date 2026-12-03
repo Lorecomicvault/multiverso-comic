@@ -10403,5 +10403,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_46_v6_el_batman_que_rie_origen",
+    "title": "¡El Batman Que Ríe! La Fusión Más Siniestra entre Bruce Wayne y el Joker 🃏🦇",
+    "description": "Top #6 Viral (103K views) en FilmCraft 60fps: Al matar al Joker, una toxina cardíaca infectó a Bruce Wayne creando al Batman Que Ríe.",
+    "hashtags": "#BatmanQueRie #TheBatmanWhoLaughs #Batman #Joker #DCComics #Reels",
+    "video_file": "scheduled_queue/046_fc_v6_el_batman_que_rie_origen/video.mp4",
+    "timestamp": "2026-12-03 07:06:26",
+    "social_links": {
+      "facebook": "1018353851330049",
+      "instagram": "https://www.instagram.com/reel/DgejU7pR2MD/",
+      "tiktok": "6b1114de5b599d9ceab97ed0",
+      "youtube": "6b1114eff2ff418fa8bbd1b4"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
