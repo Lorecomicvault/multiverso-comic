@@ -10451,5 +10451,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_49_v9_bruce_wayne_reclama_gotham_azrael",
+    "title": "¡Bruce Wayne Reclama Gotham! El Retorno del Verdadero Defensor de la Noche 🦇⚔️",
+    "description": "Top #9 Viral (76K views) en FilmCraft 60fps: Tras meses de rehabilitación física y mental, Bruce Wayne volvió para derrotar al violento Azrael en KnightsEnd.",
+    "hashtags": "#Batman #BruceWayne #Azrael #KnightsEnd #Knightfall #DCComics #Reels",
+    "video_file": "scheduled_queue/049_fc_v9_bruce_wayne_reclama_gotham_azrael/video.mp4",
+    "timestamp": "2026-12-03 18:05:24",
+    "social_links": {
+      "facebook": "3183644871832239",
+      "instagram": "https://www.instagram.com/reel/DgfuuwfzeBd/",
+      "tiktok": "6b11af51b350f8672563e134",
+      "youtube": "6b11af60a75cd8527df78599"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
