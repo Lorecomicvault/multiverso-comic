@@ -10531,5 +10531,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_54_v14_world_war_hulk_illuminati",
+    "title": "¡Hulk Aplasta a los Illuminati! La Venganza de World War Hulk 🟢👑",
+    "description": "Top #14 Viral (48.3K views) en FilmCraft 60fps: Traicionado y exiliado por sus amigos, Hulk regresó con armadura de gladiador para humillar a los Illuminati.",
+    "hashtags": "#WorldWarHulk #Hulk #Illuminati #MarvelComics #Comics #Reels",
+    "video_file": "scheduled_queue/054_fc_v14_world_war_hulk_illuminati/video.mp4",
+    "timestamp": "2026-12-04 14:08:11",
+    "social_links": {
+      "facebook": "1179383791694681",
+      "instagram": "https://www.instagram.com/reel/Dgh4Wa2SnW4/",
+      "tiktok": "6b12c9399968a0dd869d9068",
+      "youtube": "6b12c94a60279ccfc2a68a0a"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
