@@ -10483,5 +10483,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_51_v11_plastic_man_terror_batman",
+    "title": "Plastic Man: ¡El Terror Oculto de Batman en la Liga de la Justicia! 🕶️⚠️",
+    "description": "Top #11 Viral (51.9K views) en FilmCraft 60fps: En sus archivos secretos, Batman confiesa la verdad sobre Plastic Man, un ser inmortal imposible de matar.",
+    "hashtags": "#PlasticMan #Batman #JusticeLeague #TowerOfBabel #DCComics #Reels",
+    "video_file": "scheduled_queue/051_fc_v11_plastic_man_terror_batman/video.mp4",
+    "timestamp": "2026-12-04 00:05:36",
+    "social_links": {
+      "facebook": "1153302094068285",
+      "instagram": "https://www.instagram.com/reel/DggX8BlPocT/",
+      "tiktok": "6b1203b45d26d3b54ce867a0",
+      "youtube": "6b1203c587adb08dd0a86244"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
