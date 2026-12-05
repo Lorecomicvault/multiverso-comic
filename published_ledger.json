@@ -10627,5 +10627,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_60_v20_all_star_superman_final",
+    "title": "El cómic más perfecto de Superman: cuando solo le quedaba un año de vida ☀️💔",
+    "description": "Top #20 Viral (18.1K views) en FilmCraft 60fps: Saboteado por Lex Luthor con radiación solar letal, Clark Kent salvó a la Tierra una última vez.",
+    "hashtags": "#Superman #AllStarSuperman #DCComics #GrantMorrison #Reels",
+    "video_file": "scheduled_queue/060_fc_v20_all_star_superman_final/video.mp4",
+    "timestamp": "2026-12-05 14:05:01",
+    "social_links": {
+      "facebook": "1735649731322363",
+      "instagram": "https://www.instagram.com/reel/Dgkcz-KB6Si/",
+      "tiktok": "6b1419f8ad82c0e45020de04",
+      "youtube": "6b141a0813cbf22499f4608b"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
