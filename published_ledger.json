@@ -10643,5 +10643,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "192_punisher_war_machine_armadura",
+    "title": "Punisher: ¡Frank Castle con la Armadura de War Machine! 💀🚀",
+    "description": "Matthew Rosenberg y Guiu Vilanova: Frank Castle se apodera del blindaje de War Machine desatando una masacre de alta tecnología.",
+    "hashtags": "#ThePunisher #WarMachine #FrankCastle #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/192_punisher_war_machine_armadura/video.mp4",
+    "timestamp": "2026-12-05 18:04:04",
+    "social_links": {
+      "facebook": "29683438717954347",
+      "instagram": "https://www.instagram.com/reel/Dgk4LiUN5Eb/",
+      "tiktok": "6b1452031835e1e9e9d0da84",
+      "youtube": "6b1452111835e1e9e9d0e173"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
