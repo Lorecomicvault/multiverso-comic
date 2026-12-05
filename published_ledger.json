@@ -10659,5 +10659,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "193_punisher_jigsaw",
+    "title": "Punisher: ¡El Brutal Origen y la Desfiguración de Jigsaw! 🪞🩸",
+    "description": "El oscuro relato clásico de Punisher despedazando el rostro de Billy Russo para dar origen a Jigsaw.",
+    "hashtags": "#ThePunisher #Jigsaw #BillyRusso #FrankCastle #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/193_punisher_jigsaw/video.mp4",
+    "timestamp": "2026-12-05 21:04:10",
+    "social_links": {
+      "facebook": "1726713508795375",
+      "instagram": "https://www.instagram.com/reel/DglM0nvi7aJ/",
+      "tiktok": "6b147c3ab4760ec00e16f76c",
+      "youtube": "6b147c491835e1e9e9e76905"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
