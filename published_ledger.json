@@ -10723,5 +10723,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "197_green_lantern_kyle_rayner_el_ultimo_anillo",
+    "title": "Kyle Rayner: ¡El Último Anillo y el Renacer de Linterna Verde! 💚💍",
+    "description": "Green Lantern #48 por Ron Marz y Darryl Banks: El nacimiento de Kyle Rayner como el último portador del anillo verde.",
+    "hashtags": "#GreenLantern #KyleRayner #Ganthet #RonMarz #DCComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/197_green_lantern_kyle_rayner_el_ultimo_anillo/video.mp4",
+    "timestamp": "2026-12-06 14:03:48",
+    "social_links": {
+      "facebook": "1162687429478593",
+      "instagram": "https://www.instagram.com/reel/DgnBgKwNOr8/",
+      "tiktok": "6b156b2e917a597febcaaa86",
+      "youtube": "6b156b3bb4760ec00e8683b2"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
