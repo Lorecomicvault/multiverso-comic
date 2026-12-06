@@ -10707,5 +10707,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "196_hawkeye_mi_vida_como_arma_fraction",
+    "title": "Hawkeye: ¡Clint Barton y la Mafia Rusa del Chándal! 🎯🐶",
+    "description": "La legendaria etapa de Matt Fraction y David Aja en Hawkeye: Clint Barton defendiendo a su vecindario.",
+    "hashtags": "#Hawkeye #ClintBarton #MattFraction #DavidAja #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/196_hawkeye_mi_vida_como_arma_fraction/video.mp4",
+    "timestamp": "2026-12-06 10:03:49",
+    "social_links": {
+      "facebook": "1822088965733641",
+      "instagram": "https://www.instagram.com/reel/DgmmDr-BYXz/",
+      "tiktok": "6b1532f6917a597febacb8e7",
+      "youtube": "6b1533031835e1e9e93953c9"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
