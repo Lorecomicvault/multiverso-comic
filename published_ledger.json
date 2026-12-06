@@ -10755,5 +10755,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "199_daredevil_hombre_sin_miedo",
+    "title": "Daredevil: ¡El Origen Definitivo del Hombre Sin Miedo! 🦯👹",
+    "description": "Frank Miller y John Romita Jr: Daredevil The Man Without Fear, la cumbre del origen urbano de Matt Murdock.",
+    "hashtags": "#Daredevil #MattMurdock #FrankMiller #JohnRomitaJr #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/199_daredevil_hombre_sin_miedo/video.mp4",
+    "timestamp": "2026-12-06 21:03:42",
+    "social_links": {
+      "facebook": "1858302545364088",
+      "instagram": "https://www.instagram.com/reel/DgnxkI9OCm9/",
+      "tiktok": "6b15cd9e37b636f583fb0527",
+      "youtube": "6b15cdac16ab0e50caadae97"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
