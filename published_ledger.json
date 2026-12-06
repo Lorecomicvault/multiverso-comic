@@ -10675,5 +10675,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "194_punisher_oso_polar_zoologico_gnucci",
+    "title": "Punisher: ¡El Puñetazo al Oso Polar en el Zoológico! 🐻‍❄️👊",
+    "description": "Garth Ennis y Steve Dillon en The Punisher: Welcome Back, Frank; el hilarante y brutal momento del oso polar.",
+    "hashtags": "#ThePunisher #GarthEnnis #SteveDillon #MaGnucci #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/194_punisher_oso_polar_zoologico_gnucci/video.mp4",
+    "timestamp": "2026-12-06 00:03:34",
+    "social_links": {
+      "facebook": "1876689763332784",
+      "instagram": "https://www.instagram.com/reel/DglhXREJFuS/",
+      "tiktok": "6b14a6468f3fff7d72a0130e",
+      "youtube": "6b14a654917a597feb6efc4d"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
