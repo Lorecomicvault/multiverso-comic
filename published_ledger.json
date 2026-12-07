@@ -10835,5 +10835,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "204_batman_justice_buster",
+    "title": "Batman: ¡El Justice Buster Despedaza a la Liga de la Justicia! 🤖💥",
+    "description": "Scott Snyder y Greg Capullo en Batman Endgame: El colosal Justice Buster deteniendo a la Liga de la Justicia.",
+    "hashtags": "#Batman #JusticeBuster #JusticeLeague #ScottSnyder #GregCapullo #DCComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/204_batman_justice_buster/video.mp4",
+    "timestamp": "2026-12-07 18:04:48",
+    "social_links": {
+      "facebook": "902896786220071",
+      "instagram": "https://www.instagram.com/reel/DgqB1sIhjk1/",
+      "tiktok": "6b16f525d9995ed1b1642340",
+      "youtube": "6b16f5376e5e5c39661d3f2e"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
