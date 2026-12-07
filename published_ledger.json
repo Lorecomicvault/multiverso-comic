@@ -10771,5 +10771,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "200_daredevil_muerte_elektra",
+    "title": "Daredevil: ¡El Trágico Duelo y la Muerte de Elektra! 💔🗡️",
+    "description": "Frank Miller en Daredevil #181: La legendaria muerte de Elektra a manos de Bullseye.",
+    "hashtags": "#Daredevil #Elektra #Bullseye #FrankMiller #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/200_daredevil_muerte_elektra/video.mp4",
+    "timestamp": "2026-12-07 00:03:51",
+    "social_links": {
+      "facebook": "931877986582810",
+      "instagram": "https://www.instagram.com/reel/DgoGKhaSOqm/",
+      "tiktok": "6b15f7d6e73672f5f7d25de7",
+      "youtube": "6b15f7e4e64ea5ccb4f5861c"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
