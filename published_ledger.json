@@ -10787,5 +10787,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "201_doctor_strange_the_oath",
+    "title": "Doctor Strange: ¡El Juramento Hipocrático y la Cura de Wong! ⚕️🔮",
+    "description": "Brian K. Vaughan y Marcos Martín: Doctor Strange The Oath, una de las mejores historias del Hechicero Supremo.",
+    "hashtags": "#DoctorStrange #BrianKVaughan #MarcosMartin #Wong #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/201_doctor_strange_the_oath/video.mp4",
+    "timestamp": "2026-12-07 07:04:04",
+    "social_links": {
+      "facebook": "1144796305104171",
+      "instagram": "https://www.instagram.com/reel/Dgo2RO5pOg6/",
+      "tiktok": "6b165a5466486dea50ad5d86",
+      "youtube": "6b165a63d51de05ba65fd31d"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
