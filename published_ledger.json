@@ -10851,5 +10851,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "205_batman_under_red_hood",
+    "title": "Batman: ¡El Desgarrador Enfrentamiento Contra Red Hood! 🔫🩸",
+    "description": "Judd Winick en Batman: Under the Red Hood; el debate moral definitivo entre Batman, Jason Todd y el Joker.",
+    "hashtags": "#RedHood #Batman #JasonTodd #Joker #DCComics #UnderTheRedHood #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/205_batman_under_red_hood/video.mp4",
+    "timestamp": "2026-12-07 21:03:56",
+    "social_links": {
+      "facebook": "2083164555721811",
+      "instagram": "https://www.instagram.com/reel/DgqWYGui--L/",
+      "tiktok": "6b171f2b425114db89409c17",
+      "youtube": "6b171f3b509b37cfc282d4ce"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
