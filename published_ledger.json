@@ -10867,5 +10867,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "206_captain_america_asesinato_civil_war",
+    "title": "Capitán América: ¡El Asesinato en los Escalones del Tribunal! 🇺🇸💔",
+    "description": "Ed Brubaker y Steve Epting en Captain America #25: El trágico asesinato de Steve Rogers tras Civil War.",
+    "hashtags": "#CaptainAmerica #CivilWar #EdBrubaker #SteveRogers #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/206_captain_america_asesinato_civil_war/video.mp4",
+    "timestamp": "2026-12-08 00:04:56",
+    "social_links": {
+      "facebook": "1727792185573626",
+      "instagram": "https://www.instagram.com/reel/DgqrGZfhw9I/",
+      "tiktok": "6b1749958a5d25057647402f",
+      "youtube": "6b1749a547d203cbe2c660a7"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
