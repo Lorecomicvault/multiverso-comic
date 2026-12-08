@@ -10931,5 +10931,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "210_spiderman_grim_hunt",
+    "title": "Spider-Man: ¡La Venganza en Traje Negro en Grim Hunt! 🕷️🖤",
+    "description": "Joe Kelly y Michael Lark en The Amazing Spider-Man: Grim Hunt; la furia desatada del héroe en traje negro.",
+    "hashtags": "#SpiderMan #GrimHunt #Kraven #BlackSuit #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/210_spiderman_grim_hunt/video.mp4",
+    "timestamp": "2026-12-08 18:06:24",
+    "social_links": {
+      "facebook": "1493162266280323",
+      "instagram": "https://www.instagram.com/reel/Dgsm2exhgBA/",
+      "tiktok": "6b18470ad5d2bab5ac5b87c3",
+      "youtube": "6b18471929799a7594099264"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
