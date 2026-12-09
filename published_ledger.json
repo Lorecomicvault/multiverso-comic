@@ -10979,5 +10979,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "213_spiderman_vs_juggernaut",
+    "title": "Spider-Man: ¡La Increíble Batalla Para Detener a Juggernaut! 🧱🏋️‍♂️",
+    "description": "Roger Stern y John Romita Jr: The Amazing Spider-Man #229-230, ¡Nada puede detener al Juggernaut!",
+    "hashtags": "#SpiderMan #Juggernaut #RogerStern #JohnRomitaJr #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/213_spiderman_vs_juggernaut/video.mp4",
+    "timestamp": "2026-12-09 07:08:10",
+    "social_links": {
+      "facebook": "1327105016226098",
+      "instagram": "https://www.instagram.com/reel/DguAVNYvi_s/",
+      "tiktok": "6b18fe4a485da12a24ff0c20",
+      "youtube": "6b18fe58e4418da6b9f80e8b"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
