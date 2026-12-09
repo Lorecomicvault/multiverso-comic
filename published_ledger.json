@@ -10995,5 +10995,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "214_morlun_devora_ojo_spiderman",
+    "title": "Spider-Man: ¡Morlun le Arranca y Devora el Ojo a Peter Parker! 👁️🩸",
+    "description": "J. Michael Straczynski y Mike Deodato Jr en The Other: La desgarradora mutilación de Spider-Man por Morlun.",
+    "hashtags": "#SpiderMan #Morlun #TheOther #JMichaelStraczynski #MarvelComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/214_morlun_devora_ojo_spiderman/video.mp4",
+    "timestamp": "2026-12-09 10:04:01",
+    "social_links": {
+      "facebook": "1716907583111897",
+      "instagram": "https://www.instagram.com/reel/DguUdI5JSi9/",
+      "tiktok": "6b19278265553483e0179767",
+      "youtube": "6b19279065553483e0179c84"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
