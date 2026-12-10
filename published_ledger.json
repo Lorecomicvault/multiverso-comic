@@ -11059,5 +11059,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "218_shazam_billy_batson_relampago_dioses",
+    "title": "¡Shazam!: El Trueno Místico y los Poderes de los Seis Dioses ⚡🏛️",
+    "description": "Geoff Johns y Gary Frank: El origen moderno de Shazam en DC Comics, encendiendo el trueno de los dioses.",
+    "hashtags": "#Shazam #BillyBatson #GeoffJohns #GaryFrank #DCComics #CaptainMarvel #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/218_shazam_billy_batson_relampago_dioses/video.mp4",
+    "timestamp": "2026-12-10 07:05:22",
+    "social_links": {
+      "facebook": "2590669978120003",
+      "instagram": "https://www.instagram.com/reel/Dgwkw6DTZpS/",
+      "tiktok": "6b1a4f0deaf8fcd7acadb36a",
+      "youtube": "6b1a4f2feaf8fcd7acadd481"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
