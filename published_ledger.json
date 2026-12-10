@@ -11123,5 +11123,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "222_green_arrow_longbow_hunters_seattle",
+    "title": "Green Arrow: ¡La Venganza en Seattle y el Fin de las Flechas Trucadas! 🏹🩸",
+    "description": "Mike Grell en Green Arrow: The Longbow Hunters. El momento histórico en que Oliver Queen cruzó la línea letal.",
+    "hashtags": "#GreenArrow #LongbowHunters #MikeGrell #DCComics #BlackCanary #OliverQueen #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/222_green_arrow_longbow_hunters_seattle/video.mp4",
+    "timestamp": "2026-12-10 21:04:41",
+    "social_links": {
+      "facebook": "1178149644630372",
+      "instagram": "https://www.instagram.com/reel/DgyE2sKN17R/",
+      "tiktok": "6b1b13d687a8e6ef8972fec2",
+      "youtube": "6b1b13e6699ba699247ca284"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
