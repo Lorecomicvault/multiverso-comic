@@ -11091,5 +11091,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "220_wonderwoman_hiketeia_bota_batman",
+    "title": "Wonder Woman: ¡La Bota Sobre Batman y el Juramento Sagrado! 👢🦇",
+    "description": "Greg Rucka y J.G. Jones: Wonder Woman The Hiketeia; la mítica escena de Diana dominando a Batman.",
+    "hashtags": "#WonderWoman #Batman #TheHiketeia #GregRucka #DCComics #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/220_wonderwoman_hiketeia_bota_batman/video.mp4",
+    "timestamp": "2026-12-10 14:04:05",
+    "social_links": {
+      "facebook": "1019582037303208",
+      "instagram": "https://www.instagram.com/reel/DgxUtQ1tGcd/",
+      "tiktok": "6b1ab145ba910e99381006f3",
+      "youtube": "6b1ab1548f08fd5e8867f745"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
