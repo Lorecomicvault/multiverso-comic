@@ -11043,5 +11043,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "217_invincible_conquest_asalto_brutal_sangre",
+    "title": "Invincible: ¡La Sangrienta e Inolvidable Batalla Contra Conquest! 🩸🤜",
+    "description": "Invincible #61-64 por Robert Kirkman y Ryan Ottley: El choque más sangriento y brutal de Mark Grayson contra Conquest.",
+    "hashtags": "#Invincible #Conquest #MarkGrayson #Viltrumite #RobertKirkman #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/217_invincible_conquest_asalto_brutal_sangre/video.mp4",
+    "timestamp": "2026-12-10 00:04:00",
+    "social_links": {
+      "facebook": "1191428510111033",
+      "instagram": "https://www.instagram.com/reel/Dgv0lITBbls/",
+      "tiktok": "6b19ec5bffb6fd582ec5c381",
+      "youtube": "6b19ec6be63d8e6a1bcd72ae"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
