@@ -11075,5 +11075,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "219_swampthing_leccion_anatomia_vegetal",
+    "title": "Swamp Thing: ¡La Lección de Anatomía que Cambió los Cómics! 🌿🫀",
+    "description": "Alan Moore, Stephen Bissette y John Totleben en Saga of the Swamp Thing #21: La mítica 'Lección de Anatomía'.",
+    "hashtags": "#SwampThing #AlanMoore #TheAnatomyLesson #DCComics #Vertigo #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/219_swampthing_leccion_anatomia_vegetal/video.mp4",
+    "timestamp": "2026-12-10 10:03:52",
+    "social_links": {
+      "facebook": "2327580458154489",
+      "instagram": "https://www.instagram.com/reel/Dgw5O7DNSyz/",
+      "tiktok": "6b1a78f803a432177a958318",
+      "youtube": "6b1a7907ededef7c06f263ab"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
