@@ -11203,5 +11203,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "227_ms_marvel_kamala_khan_niebla_terrigena",
+    "title": "Ms. Marvel: ¡La Niebla Terrígena y el Despertar de Kamala Khan! ⚡✨",
+    "description": "G. Willow Wilson y Adrian Alphona en Ms. Marvel #1: El origen del fenómeno moderno Kamala Khan.",
+    "hashtags": "#MsMarvel #KamalaKhan #Inhumans #MarvelComics #Avengers #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/227_ms_marvel_kamala_khan_niebla_terrigena/video.mp4",
+    "timestamp": "2026-12-11 18:04:05",
+    "social_links": {
+      "facebook": "1115585004776270",
+      "instagram": "https://www.instagram.com/reel/Dg0U98JiFXA/",
+      "tiktok": "6b1c3b01b64bd9c0f1db8bb7",
+      "youtube": "6b1c3b108f298016c6557405"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
