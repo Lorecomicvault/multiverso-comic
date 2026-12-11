@@ -11187,5 +11187,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "226_moira_mactaggert_diez_vidas_house_of_x",
+    "title": "Moira MacTaggert: ¡El Secreto de las 10 Vidas que Salvaron a los Mutantes! 🧬⏳",
+    "description": "Jonathan Hickman y Pepe Larraz en House of X #2: La monumental revelación de las diez vidas de Moira.",
+    "hashtags": "#MoiraMacTaggert #HouseOfX #PowersOfX #XMen #Krakoa #JonathanHickman #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/226_moira_mactaggert_diez_vidas_house_of_x/video.mp4",
+    "timestamp": "2026-12-11 14:03:56",
+    "social_links": {
+      "facebook": "1808010830467874",
+      "instagram": "https://www.instagram.com/reel/Dgz5f19CfKI/",
+      "tiktok": "6b1c02ba36ed94699252d7ec",
+      "youtube": "6b1c02ca36ed94699252e1d5"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
