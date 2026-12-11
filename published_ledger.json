@@ -11171,5 +11171,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "225_miles_morales_legado_prodigio",
+    "title": "Miles Morales: ¡La Muerte de Peter Parker y el Nacimiento del Prodigio! 🕷️⚡",
+    "description": "Brian Michael Bendis y Sara Pichelli en Ultimate Comics Spider-Man: El nacimiento del fenómeno Miles Morales.",
+    "hashtags": "#MilesMorales #SpiderMan #UltimateSpiderMan #MarvelComics #PeterParker #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/225_miles_morales_legado_prodigio/video.mp4",
+    "timestamp": "2026-12-11 10:04:48",
+    "social_links": {
+      "facebook": "1862054888472274",
+      "instagram": "https://www.instagram.com/reel/DgzeInKi5ws/",
+      "tiktok": "6b1bcab071b62b5b575ec900",
+      "youtube": "6b1bcabedbdd42ce3ada55b9"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
