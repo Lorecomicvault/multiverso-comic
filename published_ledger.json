@@ -11235,5 +11235,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "229_taskmaster_memoria_fotografica_olvido",
+    "title": "Taskmaster: ¡Reflejos Fotográficos Supremos al Precio de sus Recuerdos! 💀⚔️",
+    "description": "Fred Van Lente y Jefte Palo en Taskmaster: Unthinkable. La desgarradora tragedia del mercenario que lo olvida todo.",
+    "hashtags": "#Taskmaster #MarvelComics #CaptainAmerica #Avengers #BlackWidow #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/229_taskmaster_memoria_fotografica_olvido/video.mp4",
+    "timestamp": "2026-12-12 00:04:17",
+    "social_links": {
+      "facebook": "2436246326774972",
+      "instagram": "https://www.instagram.com/reel/Dg0-MjgJ2Cj/",
+      "tiktok": "6b1c8f67bc9ba00e32388582",
+      "youtube": "6b1c8f77eb81417f37dd9713"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
