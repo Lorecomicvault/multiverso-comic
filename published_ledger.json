@@ -11315,5 +11315,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "234_cynthia_von_doom_pacto_mefisto",
+    "title": "Doctor Doom: ¡El Origen Trágico de Cynthia Von Doom y el Pacto con Mefisto! 🔮🔥",
+    "description": "Ed Brubaker y Paolo Rivera en Books of Doom #1: El desgarrador pacto que forjó el destino de Victor Von Doom.",
+    "hashtags": "#DoctorDoom #BooksOfDoom #Mephisto #MarvelComics #EdBrubaker #Latveria #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/234_cynthia_von_doom_pacto_mefisto/video.mp4",
+    "timestamp": "2026-12-12 21:04:29",
+    "social_links": {
+      "facebook": "1566796352032295",
+      "instagram": "https://www.instagram.com/reel/Dg3ObOfBAJE/",
+      "tiktok": "6b1db6cd669944ad5ff72e96",
+      "youtube": "6b1db6dbf30f22d706eaef6f"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
