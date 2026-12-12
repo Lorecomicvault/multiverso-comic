@@ -11283,5 +11283,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "232_cosmic_ghost_rider_origen_pacto_galactus",
+    "title": "Cosmic Ghost Rider: ¡El Origen de Frank Castle y el Pacto con Galactus! 💀🔥🌌",
+    "description": "Donny Cates y Geoff Shaw en Thanos #13: El demencial origen de Frank Castle como Cosmic Ghost Rider.",
+    "hashtags": "#CosmicGhostRider #FrankCastle #ThanosWins #DonnyCates #MarvelComics #Galactus #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/232_cosmic_ghost_rider_origen_pacto_galactus/video.mp4",
+    "timestamp": "2026-12-12 14:03:57",
+    "social_links": {
+      "facebook": "1138261115740922",
+      "instagram": "https://www.instagram.com/reel/Dg2eSfMpgd8/",
+      "tiktok": "6b1d5438bc9ba00e326d2d5c",
+      "youtube": "6b1d5447f30f22d706cd72ad"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
