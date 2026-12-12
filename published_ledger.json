@@ -11251,5 +11251,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "230_thor_unworthy_susurro",
+    "title": "Thor: ¡El Susurro en la Luna que le Arrebató el Mjolnir! 🔨🌕⚡",
+    "description": "Jason Aaron en Original Sin y The Unworthy Thor: El misterioso susurro de Nick Fury que despojó a Thor del Mjolnir.",
+    "hashtags": "#Thor #UnworthyThor #Mjolnir #NickFury #Gorr #MarvelComics #OriginalSin #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/230_thor_unworthy_susurro/video.mp4",
+    "timestamp": "2026-12-12 07:03:55",
+    "social_links": {
+      "facebook": "1510827487862484",
+      "instagram": "https://www.instagram.com/reel/Dg1uMn7NBpn/",
+      "tiktok": "6b1cf1caf30f22d706af35f3",
+      "youtube": "6b1cf1d86424bceeb2012606"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
