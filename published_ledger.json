@@ -11395,5 +11395,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "239_batman_knightfall_liberacion_arkham_bane",
+    "title": "Batman: Knightfall - ¡El Ataque de Bane y la Fuga Masiva de Arkham! 🦇💥💣",
+    "description": "Chuck Dixon y Graham Nolan en Batman: Knightfall. El audaz plan de Bane al liberar Arkham para agotar al Caballero Oscuro.",
+    "hashtags": "#Batman #Knightfall #Bane #ArkhamAsylum #DCComics #Joker #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/239_batman_knightfall_liberacion_arkham_bane/video.mp4",
+    "timestamp": "2026-12-13 18:04:27",
+    "social_links": {
+      "facebook": "1144267871732563",
+      "instagram": "https://www.instagram.com/reel/Dg5emFPQJ_k/",
+      "tiktok": "6b1ede1d409ff95798861649",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
