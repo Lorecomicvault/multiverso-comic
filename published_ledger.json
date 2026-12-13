@@ -11347,5 +11347,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "236_secret_wars_choque_incursion_multiverso",
+    "title": "Secret Wars: ¡La Incursión Final y el Choque Destructivo de Tierras! 💥🌌",
+    "description": "Jonathan Hickman y Esad Ribic en Secret Wars #1: El choque definitivo que borró el multiverso de Marvel.",
+    "hashtags": "#SecretWars #JonathanHickman #EsadRibic #Avengers #MarvelComics #Battleworld #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/236_secret_wars_choque_incursion_multiverso/video.mp4",
+    "timestamp": "2026-12-13 07:03:42",
+    "social_links": {
+      "facebook": "1217432803950541",
+      "instagram": "https://www.instagram.com/reel/Dg4TADzOt79/",
+      "tiktok": "6b1e433e57640054285fefd4",
+      "youtube": "6b1e434c74fb13340938d982"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
