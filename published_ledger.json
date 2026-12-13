@@ -11379,5 +11379,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "238_uncanny_xforce_apocalipsis_clon_fantomex",
+    "title": "Uncanny X-Force: ¡El Disparo de Fantomex al Niño Apocalipsis! 🔫🩸🧬",
+    "description": "Rick Remender y Jerome Opeña en Uncanny X-Force: The Apocalypse Solution. El disparo más controvertido de los mutantes.",
+    "hashtags": "#UncannyXForce #Fantomex #Wolverine #Apocalypse #RickRemender #XMen #MarvelComics #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/238_uncanny_xforce_apocalipsis_clon_fantomex/video.mp4",
+    "timestamp": "2026-12-13 14:04:08",
+    "social_links": {
+      "facebook": "1725628102247437",
+      "instagram": "https://www.instagram.com/reel/Dg5DHQyqm7G/",
+      "tiktok": "6b1ea5c974fb13340957936e",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
