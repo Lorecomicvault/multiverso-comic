@@ -11411,5 +11411,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "240_xmen_schism_duelo_wolverine_cyclops",
+    "title": "X-Men: Schism - ¡El Sangriento Duelo entre Wolverine y Cyclops! ⚔️🩸🤖",
+    "description": "Jason Aaron y Carlos Pacheco en X-Men: Schism. La ruptura definitiva de la hermandad mutante entre Cyclops y Wolverine.",
+    "hashtags": "#XMen #Schism #Wolverine #Cyclops #JasonAaron #MarvelComics #Mutants #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/240_xmen_schism_duelo_wolverine_cyclops/video.mp4",
+    "timestamp": "2026-12-13 21:03:40",
+    "social_links": {
+      "facebook": "1781400292965721",
+      "instagram": "https://www.instagram.com/reel/Dg5zIomyo9M/",
+      "tiktok": "6b1f081d57640054289efa2d",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
