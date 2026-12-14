@@ -11459,5 +11459,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "130_cassandra_nova_genocidio_genosha_centinelas",
+    "title": "X-Men: ¡El Genocidio de 16 Millones de Mutantes en Genosha! 🤖💥",
+    "description": "Cassandra Nova arrasa la isla de Genosha erradicando a dieciséis millones de mutantes en New X-Men.",
+    "hashtags": "#XMen #Genosha #CassandraNova #Sentinels #GrantMorrison #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/cassandra_nova_genocidio_genosha_centinelas/video.mp4",
+    "timestamp": "2026-12-14 10:05:07",
+    "social_links": {
+      "facebook": "1720256466441479",
+      "instagram": "https://www.instagram.com/reel/Dg7MjFkwgsp/",
+      "tiktok": "6b1fbf4146927f24b9495225",
+      "youtube": "6b1fbf5046927f24b9495984"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
