@@ -11427,5 +11427,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "241_ultimatum_magneto_tsunami_manhattan",
+    "title": "Ultimatum: ¡El Tsunami de Magneto y la Masacre de Manhattan! 🌊⚡🩸",
+    "description": "Jeph Loeb y David Finch en Ultimatum: El catastrófico evento que ahogó el universo Ultimate de Marvel.",
+    "hashtags": "#Ultimatum #Magneto #UltimateMarvel #JephLoeb #DavidFinch #MarvelComics #Comics #Shorts #Reels",
+    "video_file": "scheduled_queue/241_ultimatum_magneto_tsunami_manhattan/video.mp4",
+    "timestamp": "2026-12-14 00:03:39",
+    "social_links": {
+      "facebook": "2140524207350493",
+      "instagram": "https://www.instagram.com/reel/Dg6Hux6JP2x/",
+      "tiktok": "6b1f324ccc218f1d97d6df98",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
