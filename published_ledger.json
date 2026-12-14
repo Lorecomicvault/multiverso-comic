@@ -11443,5 +11443,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "242_doctor_doom_conquista_latveria_zorba",
+    "title": "Doctor Doom: ¡La Caída del Tirano Zorba y Conquista de Latveria! 👑🛡️⚡",
+    "description": "Ed Brubaker en Books of Doom #6: El día que Victor Von Doom derrocó al tirano Zorba y se proclamó soberano.",
+    "hashtags": "#DoctorDoom #BooksOfDoom #MarvelComics #Latveria #VictorVonDoom #Comics #Shorts #Reels #TikTok",
+    "video_file": "scheduled_queue/242_doctor_doom_conquista_latveria_zorba/video.mp4",
+    "timestamp": "2026-12-14 07:04:06",
+    "social_links": {
+      "facebook": "1476546844632952",
+      "instagram": "https://www.instagram.com/reel/Dg631ZLhdTm/",
+      "tiktok": "6b1f94d2409ff95798b91df7",
+      "youtube": "6b1f94df5764005428c55943"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
