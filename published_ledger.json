@@ -11485,5 +11485,15 @@
     "mode": "live_release",
     "video_file": "Ghost_Rider_Trail_of_Tears_La_Brutal_Venganza_Sangrienta_del_Siglo_XIX.mp4",
     "status": "published"
+  },
+  {
+    "id": "silver_surfer_parable_false_messiah",
+    "title": "¡Silver Surfer Enfrenta al Falso Dios! El Día que la Humanidad Adoró a Galactus 🌌👁️",
+    "character": "Silver Surfer",
+    "theme_signature": "silver_surfer:parable:galactus_false_messiah",
+    "date": "2026-12-17 21:15",
+    "mode": "live_release",
+    "video_file": "Silver_Surfer_Enfrenta_al_Falso_Dios_El_Día_que_la_Humanidad_Adoró_a_Galactus.mp4",
+    "status": "published"
   }
 ]
