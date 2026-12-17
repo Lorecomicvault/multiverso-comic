@@ -11475,5 +11475,15 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "ghost_rider_trail_of_tears_vengeance",
+    "title": "¡Ghost Rider Trail of Tears! La Brutal Venganza Sangrienta del Siglo XIX 💀🔥",
+    "character": "Ghost Rider",
+    "theme_signature": "ghost_rider:trail_of_tears:travis_parham_vengeance",
+    "date": "2026-12-17 10:17",
+    "mode": "live_release",
+    "video_file": "Ghost_Rider_Trail_of_Tears_La_Brutal_Venganza_Sangrienta_del_Siglo_XIX.mp4",
+    "status": "published"
   }
 ]
