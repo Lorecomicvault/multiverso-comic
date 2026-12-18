@@ -1,0 +1,18 @@
+{
+  "slot": 70,
+  "queue_folder": "070_fc_knightfall_bane_quiebra_gotham",
+  "id": "fc_70_knightfall_bane_quiebra_gotham",
+  "title": "¡El Día Que Bane Quebró a Batman y Tomó el Control Total de Gotham! 🦇💥",
+  "character": "Bane Knightfall",
+  "description": "En Batman: Knightfall, Bane liberó a todos los criminales de Arkham para agotar a Bruce Wayne antes de partirle la espalda en la Baticueva.",
+  "hashtags": "#Batman #Bane #Knightfall #DCComics #Gotham #ComicsNarrados #Reels #Shorts",
+  "duration": 38.38,
+  "size_mb": 27.41,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_fast_1layer_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Cómics ZaZooM)",
+  "voice_mode": "zazoom",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-18 16:53:32"
+}
