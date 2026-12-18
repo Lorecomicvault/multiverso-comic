@@ -116,6 +116,65 @@ def prepare_panel_layers(src_image: Path, out_bg: Path, out_fg: Path) -> tuple[t
         return (1080, 1920), (target_w, target_h)
 
 
+def prepare_composite_panel(src_image: Path, out_img: Path, target_w: int = 1080, target_h: int = 1920) -> tuple[int, int]:
+    """
+    Pre-renders a single 1080x1920 composite frame (atmospheric blurred 100% cover bed +
+    crisp HDR-graded foreground panel with subtle drop shadow) for 2x faster single-track
+    FilmCraft GPU export with zero gaps and cohesive Ken Burns motion.
+    """
+    from PIL import ImageOps
+
+    with Image.open(src_image) as raw:
+        im = raw.convert("RGB")
+        w, h = im.size
+
+        # 1. Atmospheric blurred full-bleed bed (1080x1920)
+        bg_scale = max(target_w / w, target_h / h)
+        bw, bh = int(round(w * bg_scale)), int(round(h * bg_scale))
+        bg = im.resize((bw, bh), Image.Resampling.LANCZOS)
+        left = (bw - target_w) // 2
+        top = (bh - target_h) // 2
+        bg = bg.crop((left, top, left + target_w, top + target_h))
+        bg = bg.filter(ImageFilter.GaussianBlur(30))
+        bg = ImageEnhance.Brightness(bg).enhance(0.42)
+        bg = ImageEnhance.Contrast(bg).enhance(1.12)
+
+        # 2. Sharp HDR-graded foreground comic panel fitted cleanly inside the safe visual band
+        # Safe vertical band leaves room for top hook pill (~280px) & bottom karaoke (~340px)
+        max_fg_w = int(target_w * 0.96)
+        max_fg_h = int(target_h * 0.68)
+        fg_scale = min(max_fg_w / w, max_fg_h / h)
+        # Portrait comic pages look great slightly taller if narrow
+        if h / w >= 1.4:
+            fg_scale = min(target_w / w, int(target_h * 0.72) / h)
+        fw, fh = max(1, int(round(w * fg_scale))), max(1, int(round(h * fg_scale)))
+        fg = im.resize((fw, fh), Image.Resampling.LANCZOS)
+        fg = ImageEnhance.Contrast(fg).enhance(1.15)
+        fg = ImageEnhance.Color(fg).enhance(1.18)
+        fg = ImageEnhance.Sharpness(fg).enhance(1.35)
+        fg_bordered = ImageOps.expand(fg, border=4, fill=(10, 10, 14))
+
+        px = (target_w - fg_bordered.width) // 2
+        # Slight upward bias to sit comfortably above karaoke area and clear top hook pill
+        py = max(255, (target_h - fg_bordered.height) // 2 - 20)
+        if py + fg_bordered.height > target_h - 240:
+            py = max(80, (target_h - fg_bordered.height) // 2)
+
+        # Soft dark drop-shadow behind panel
+        shadow = Image.new("RGBA", (fg_bordered.width + 28, fg_bordered.height + 28), (0, 0, 0, 0))
+        sh_box = Image.new("RGBA", (fg_bordered.width + 8, fg_bordered.height + 8), (0, 0, 0, 175))
+        shadow.paste(sh_box, (10, 14))
+        shadow = shadow.filter(ImageFilter.GaussianBlur(10))
+
+        bg_rgba = bg.convert("RGBA")
+        bg_rgba.paste(shadow, (px - 10, py - 10), shadow)
+        bg_rgba.paste(fg_bordered.convert("RGBA"), (px, py))
+
+        out_img.parent.mkdir(parents=True, exist_ok=True)
+        bg_rgba.convert("RGB").save(out_img, "JPEG", quality=93)
+        return (target_w, target_h)
+
+
 class FilmCraftClient:
     """Persistent stdio JSON-RPC client for filmcraft-cli mcp."""
 
@@ -347,14 +406,18 @@ def assemble_filmcraft_reel(
     output_mp4: str | Path,
     work_dir: str | Path,
     hook_text: str | None = None,
-    hook_duration: float = 7.0,
+    hook_duration: float = 5.5,
     music_bed: str | Path | None = None,
     sfx_transition: str | Path | None = None,
     seq_name: str = "Multiverso_FilmCraft_60fps",
-    bitrate_kbps: int = 6500,
+    bitrate_kbps: int = 6000,
+    single_layer: bool = False,
+    bitrate_mode: str | None = None,
 ) -> float:
     """
     Builds and exports a full 1080x1920 @ 60fps FilmCraft sequence with GPU acceleration.
+    When single_layer=True, pre-bakes atmospheric BG + HDR FG into one 1080x1920 V1 track
+    with cohesive Ken Burns motion, cutting FilmCraft GPU export time significantly.
     """
     work_dir = Path(work_dir)
     work_dir.mkdir(parents=True, exist_ok=True)
@@ -376,20 +439,27 @@ def assemble_filmcraft_reel(
     bg_paths = []
     fg_paths = []
     fg_dims = []
-    for idx, sc in enumerate(scene_items):
-        bg_p = layers_dir / f"bg_{idx+1:02d}.jpg"
-        fg_p = layers_dir / f"fg_{idx+1:02d}.jpg"
-        _, (fw, fh) = prepare_panel_layers(Path(sc["image"]), bg_p, fg_p)
-        bg_paths.append(str(bg_p.resolve()))
-        fg_paths.append(str(fg_p.resolve()))
-        fg_dims.append((fw, fh))
+    if single_layer:
+        for idx, sc in enumerate(scene_items):
+            comp_p = layers_dir / f"comp_{idx+1:02d}.jpg"
+            dims = prepare_composite_panel(Path(sc["image"]), comp_p)
+            fg_paths.append(str(comp_p.resolve()))
+            fg_dims.append(dims)
+    else:
+        for idx, sc in enumerate(scene_items):
+            bg_p = layers_dir / f"bg_{idx+1:02d}.jpg"
+            fg_p = layers_dir / f"fg_{idx+1:02d}.jpg"
+            _, (fw, fh) = prepare_panel_layers(Path(sc["image"]), bg_p, fg_p)
+            bg_paths.append(str(bg_p.resolve()))
+            fg_paths.append(str(fg_p.resolve()))
+            fg_dims.append((fw, fh))
 
     # Pre-loop background music track
     looped_music = None
     if music_bed and Path(music_bed).exists() and os.environ.get("NO_MUSIC", "0") != "1":
         looped_music = prepare_looped_audio(Path(music_bed), total_dur, work_dir / "music_looped.wav")
 
-    media_to_import = bg_paths + fg_paths + [str(Path(narration_audio).resolve())]
+    media_to_import = (fg_paths if single_layer else (bg_paths + fg_paths)) + [str(Path(narration_audio).resolve())]
     has_music = looped_music is not None and looped_music.exists()
     has_sfx = sfx_transition is not None and Path(sfx_transition).exists()
     if has_music:
@@ -400,11 +470,15 @@ def assemble_filmcraft_reel(
     transitions_cycle = ["page_turn", "cross_zoom", "whip", "page_peel", "flash"]
     karaoke_beats = _group_karaoke_phrases(words_timing, max_words=3, max_chars=22)
 
-    print(f"[FilmCraft GPU] Ensamblando '{seq_name}' ({len(scene_items)} viñetas, {len(karaoke_beats)} beats karaoke, {total_dur:.2f}s)...")
+    print(f"[FilmCraft GPU] Ensamblando '{seq_name}' ({len(scene_items)} viñetas, {len(karaoke_beats)} beats karaoke, {total_dur:.2f}s, 1L={single_layer})...")
 
     with FilmCraftClient() as fc:
         # Enable GPU renderer before creating/rendering sequence
         fc.cmd("file.projectSettings.general", {"renderer": "gpu"})
+
+        num_video_tracks = 3 if single_layer else 4
+        sub_track_idx = 1 if single_layer else 2
+        hook_track_idx = 2 if single_layer else 3
 
         fc.cmd(
             "file.newSequence",
@@ -414,83 +488,117 @@ def assemble_filmcraft_reel(
                 "height": 1920,
                 "fps": 60.0,
                 "sampleRate": 48000,
-                "video": 4,
+                "video": num_video_tracks,
                 "audio": 3,
             },
         )
 
         item_ids = fc.media_import(media_to_import)
         n = len(scene_items)
-        bg_item_ids = item_ids[:n]
-        fg_item_ids = item_ids[n : 2 * n]
-        narr_item_id = item_ids[2 * n]
-        idx_cursor = 2 * n + 1
+        if single_layer:
+            bg_item_ids = []
+            fg_item_ids = item_ids[:n]
+            narr_item_id = item_ids[n]
+            idx_cursor = n + 1
+        else:
+            bg_item_ids = item_ids[:n]
+            fg_item_ids = item_ids[n : 2 * n]
+            narr_item_id = item_ids[2 * n]
+            idx_cursor = 2 * n + 1
         music_item_id = item_ids[idx_cursor] if has_music else None
         if has_music:
             idx_cursor += 1
         sfx_item_id = item_ids[idx_cursor] if has_sfx else None
 
-        # Place V1 (BG) & V2 (FG) sequentially using EXACT INTEGER TICKS
+        # Place video panels sequentially using CUMULATIVE integer 60fps ticks (zero audio/video drift)
         cur_frame = 0
+        cum_sec = 0.0
         cut_frames = []
-        v2_clips = []
+        v_top_clips = []
         for idx, sc in enumerate(scene_items):
-            dur_frames = max(60, int(round(float(sc["duration"]) * 60.0)))
-            if idx == n - 1 and cur_frame + dur_frames < total_frames:
-                dur_frames = total_frames - cur_frame
+            cum_sec += float(sc["duration"])
+            if idx == n - 1:
+                end_frame = max(cur_frame + 60, total_frames)
+            else:
+                end_frame = max(cur_frame + 60, int(round(cum_sec * 60.0)))
+            dur_frames = end_frame - cur_frame
 
             start_ticks = frames_to_ticks(cur_frame)
             dur_ticks = frames_to_ticks(dur_frames)
-            end_ticks = frames_to_ticks(cur_frame + dur_frames)
+            end_ticks = frames_to_ticks(end_frame)
 
             fw, fh = fg_dims[idx]
             bg_mot, fg_mot = _motion_choreography(idx, fw, fh)
 
-            # V1: Blurred Moving Background
-            c_bg = fc.cmd(
-                "timeline.place",
-                {
-                    "item": bg_item_ids[idx],
-                    "track": "V1",
-                    "time": start_ticks,
-                    "duration": dur_ticks,
-                },
-            )["clips"][0]
-            fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "scale", "value": bg_mot["scale"][0], "time": start_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "scale", "value": bg_mot["scale"][1], "time": end_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "position", "value": bg_mot["pos"][0], "time": start_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "position", "value": bg_mot["pos"][1], "time": end_ticks, "keyframe": True})
+            if single_layer:
+                # V1: Cohesive Ken Burns on pre-composited 1080x1920 layer (smooth 102% -> 111% + subtle pan)
+                s0 = 102.0 if idx % 2 == 0 else 111.0
+                s1 = 111.0 if idx % 2 == 0 else 102.0
+                dy = -18 if idx % 2 == 0 else 18
+                c_fg = fc.cmd(
+                    "timeline.place",
+                    {
+                        "item": fg_item_ids[idx],
+                        "track": "V1",
+                        "time": start_ticks,
+                        "duration": dur_ticks,
+                    },
+                )["clips"][0]
+                v_top_clips.append(c_fg)
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": s0, "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": s1, "time": end_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": [540, 960 - dy], "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": [540, 960 + dy], "time": end_ticks, "keyframe": True})
+            else:
+                # V1: Blurred Moving Background
+                c_bg = fc.cmd(
+                    "timeline.place",
+                    {
+                        "item": bg_item_ids[idx],
+                        "track": "V1",
+                        "time": start_ticks,
+                        "duration": dur_ticks,
+                    },
+                )["clips"][0]
+                fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "scale", "value": bg_mot["scale"][0], "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "scale", "value": bg_mot["scale"][1], "time": end_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "position", "value": bg_mot["pos"][0], "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_bg, "effect": "motion", "param": "position", "value": bg_mot["pos"][1], "time": end_ticks, "keyframe": True})
 
-            # V2: Sharp HDR Foreground Panel
-            c_fg = fc.cmd(
-                "timeline.place",
-                {
-                    "item": fg_item_ids[idx],
-                    "track": "V2",
-                    "time": start_ticks,
-                    "duration": dur_ticks,
-                },
-            )["clips"][0]
-            v2_clips.append(c_fg)
-            fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": fg_mot["scale"][0], "time": start_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": fg_mot["scale"][1], "time": end_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": fg_mot["pos"][0], "time": start_ticks, "keyframe": True})
-            fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": fg_mot["pos"][1], "time": end_ticks, "keyframe": True})
+                # V2: Sharp HDR Foreground Panel
+                c_fg = fc.cmd(
+                    "timeline.place",
+                    {
+                        "item": fg_item_ids[idx],
+                        "track": "V2",
+                        "time": start_ticks,
+                        "duration": dur_ticks,
+                    },
+                )["clips"][0]
+                v_top_clips.append(c_fg)
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": fg_mot["scale"][0], "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "scale", "value": fg_mot["scale"][1], "time": end_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": fg_mot["pos"][0], "time": start_ticks, "keyframe": True})
+                fc.cmd("effects.setParam", {"clip": c_fg, "effect": "motion", "param": "position", "value": fg_mot["pos"][1], "time": end_ticks, "keyframe": True})
 
-            cur_frame += dur_frames
+            cur_frame = end_frame
             if idx < n - 1:
                 cut_frames.append(cur_frame)
 
-        # Verify zero gaps on V1 and V2 via sequence_inspect
+        # Verify zero gaps on video tracks via sequence_inspect
         seq_info = fc.sequence_inspect()
         v1_count = len(seq_info["video"][0]["items"])
-        v2_count = len(seq_info["video"][1]["items"])
-        if v1_count != n or v2_count != n:
-            raise RuntimeError(f"Timeline layout mismatch: V1 has {v1_count}, V2 has {v2_count}, expected {n}")
+        if single_layer:
+            if v1_count != n:
+                raise RuntimeError(f"Timeline layout mismatch: V1 has {v1_count}, expected {n}")
+        else:
+            v2_count = len(seq_info["video"][1]["items"])
+            if v1_count != n or v2_count != n:
+                raise RuntimeError(f"Timeline layout mismatch: V1 has {v1_count}, V2 has {v2_count}, expected {n}")
 
-        # Apply Kinetic Transitions on V2 cuts (target V2 or select clip explicitly)
+        # Apply Kinetic Transitions on top panel cuts
         for i_cut, cut_f in enumerate(cut_frames):
-            c_target = v2_clips[i_cut]
+            c_target = v_top_clips[i_cut]
             trans_fx = transitions_cycle[i_cut % len(transitions_cycle)]
             try:
                 fc.cmd("timeline.select", {"clips": [c_target]})
@@ -528,7 +636,7 @@ def assemble_filmcraft_reel(
             if sfx_clips:
                 fc.cmd("clip.audioGain", {"clips": sfx_clips, "mode": "set", "db": -7.5})
 
-        # Place Master Karaoke Subtitles on V3
+        # Place Master Karaoke Subtitles
         for beat in karaoke_beats:
             if beat["start_frame"] >= cur_frame:
                 continue
@@ -544,7 +652,7 @@ def assemble_filmcraft_reel(
                     "size": 76,
                     "font": "Impact",
                     "seconds": dur_f / 60.0,
-                    "track": 2,
+                    "track": sub_track_idx,
                     "time": frames_to_ticks(beat["start_frame"]),
                 },
             )
@@ -575,7 +683,7 @@ def assemble_filmcraft_reel(
                 },
             )
 
-        # Place Floating White Hook Pill Card on V4 (Opening Act)
+        # Place Floating White Hook Pill Card (Opening Act)
         if hook_text:
             clean_hook = hook_text.strip().upper()
             h_dur = min(hook_duration, cur_frame / 60.0)
@@ -586,7 +694,7 @@ def assemble_filmcraft_reel(
                     "position": [540, 215],
                     "size": [940, 130],
                     "seconds": h_dur,
-                    "track": 3,
+                    "track": hook_track_idx,
                     "time": 0,
                 },
             )
@@ -622,20 +730,20 @@ def assemble_filmcraft_reel(
         # Export Final Video
         t_exp = time.time()
         print(f"[FilmCraft GPU] Exportando video master 1080x1920 @ 60fps -> {output_mp4.name}...")
-        exp_res = fc.cmd(
-            "file.exportMedia",
-            {
-                "path": str(output_mp4.resolve()),
-                "format": "h264",
-                "width": 1080,
-                "height": 1920,
-                "fps": 60.0,
-                "bitrateKbps": bitrate_kbps,
-                "hardwareEncoding": "auto",
-                "audio": True,
-                "wait": True,
-            },
-        )
+        exp_args = {
+            "path": str(output_mp4.resolve()),
+            "format": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 60.0,
+            "bitrateKbps": bitrate_kbps,
+            "hardwareEncoding": "auto",
+            "audio": True,
+            "wait": True,
+        }
+        if bitrate_mode:
+            exp_args["bitrateMode"] = bitrate_mode
+        exp_res = fc.cmd("file.exportMedia", exp_args)
         print(
             f"[FilmCraft GPU] Exportado en {time.time() - t_exp:.1f}s -> "
             f"{exp_res.get('result', {}).get('frames', 0)} frames "

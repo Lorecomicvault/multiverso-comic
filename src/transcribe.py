@@ -18,6 +18,17 @@ import whisper
 HIGHLIGHT_COLOR = '&H0000FFFF&'  # Amarillo brillante en formato ASS (BGR)
 NORMAL_COLOR = '&H00FFFFFF&'     # Blanco puro en formato ASS
 
+_WHISPER_MODEL_CACHE: dict[tuple[str, str], object] = {}
+
+
+def _get_whisper_model(model_name: str, device: str):
+    key = (model_name, device)
+    model = _WHISPER_MODEL_CACHE.get(key)
+    if model is None:
+        model = whisper.load_model(model_name, device=device)
+        _WHISPER_MODEL_CACHE[key] = model
+    return model
+
 
 def transcribe_with_words(audio_path: str, model_name: str = 'small', language: str | None = None):
     model = whisper.load_model(model_name)
@@ -46,7 +57,7 @@ def extract_scene_word_timings(voice_results: dict, output_json: str, language: 
     import json
     from .composer import get_duration
 
-    model = whisper.load_model(model_name, device=device)
+    model = _get_whisper_model(model_name, device)
     all_words = []
     accumulated_offset = 0.0
 
