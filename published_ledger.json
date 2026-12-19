@@ -11511,5 +11511,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_62_injustice_ajedrez_superman_flash",
+    "title": "¡El Debate de Ajedrez Que Demostró Por Qué Flash Es Más Peligroso Que Superman! ♟️⚡",
+    "description": "En Injustice, Barry Allen y Clark Kent jugaron cientos de partidas de ajedrez a supervelocidad revelando la oscura caída de Superman.",
+    "hashtags": "#Flash #Superman #Injustice #DCComics #LigaDeLaJusticia #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/062_fc_injustice_ajedrez_superman_flash/video.mp4",
+    "timestamp": "2026-12-19 07:04:29",
+    "social_links": {
+      "facebook": "4688336204764014",
+      "instagram": "https://www.instagram.com/reel/DhHv3Lvv02R/",
+      "tiktok": "6b262c6ea35e6e409da7b71b",
+      "youtube": "6b262c7cb69b913abbaac8c6"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
