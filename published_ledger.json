@@ -11559,5 +11559,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_65_jla_torre_babel_planes_batman",
+    "title": "¡Los Planes Secretos de Batman Para Derrotar a Toda la Liga de la Justicia! 🦇⚡",
+    "description": "En Torre de Babel, Ra's al Ghul robó los archivos secretos que Bruce Wayne diseñó para neutralizar a Flash, Linterna Verde y Superman.",
+    "hashtags": "#Batman #LigaDeLaJusticia #Superman #Flash #DCComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/065_fc_jla_torre_babel_planes_batman/video.mp4",
+    "timestamp": "2026-12-19 18:04:10",
+    "social_links": {
+      "facebook": "1771658997687463",
+      "instagram": "https://www.instagram.com/reel/DhI7UeCIAAh/",
+      "tiktok": "6b26c706544619e160b10802",
+      "youtube": "6b26c714425e7504c44dda07"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
