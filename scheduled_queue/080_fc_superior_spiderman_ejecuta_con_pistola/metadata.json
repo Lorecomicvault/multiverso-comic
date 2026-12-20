@@ -1,0 +1,18 @@
+{
+  "slot": 80,
+  "queue_folder": "080_fc_superior_spiderman_ejecuta_con_pistola",
+  "id": "fc_80_superior_spiderman_ejecuta_con_pistola",
+  "title": "¡El Día Que Spider-Man Ejecutó a Un Villano Con Una Pistola En Público! 🔫🕷️",
+  "character": "Superior Spider-Man Massacre",
+  "description": "En Superior Spider-Man #5, Otto Octavius dejó de seguir la regla de no matar: desarmó al asesino Massacre y apretó el gatillo frente a Peter Parker.",
+  "hashtags": "#SuperiorSpiderMan #SpiderMan #OttoOctavius #MarvelComics #ComicsNarrados #Reels #Shorts",
+  "duration": 41.09,
+  "size_mb": 28.83,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Cómics ZaZooM ~175 WPM)",
+  "voice_mode": "zazoom",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-20 16:18:58"
+}
