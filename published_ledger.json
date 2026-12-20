@@ -11639,5 +11639,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_70_knightfall_bane_quiebra_gotham",
+    "title": "¡El Día Que Bane Quebró a Batman y Tomó el Control Total de Gotham! 🦇💥",
+    "description": "En Batman: Knightfall, Bane liberó a todos los criminales de Arkham para agotar a Bruce Wayne antes de partirle la espalda en la Baticueva.",
+    "hashtags": "#Batman #Bane #Knightfall #DCComics #Gotham #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/070_fc_knightfall_bane_quiebra_gotham/video.mp4",
+    "timestamp": "2026-12-20 14:04:29",
+    "social_links": {
+      "facebook": "1748985930132610",
+      "instagram": "https://www.instagram.com/reel/DhLEskDhGQ2/",
+      "tiktok": "6b27e05fba690c34a14df840",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
