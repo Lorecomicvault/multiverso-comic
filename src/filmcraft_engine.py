@@ -175,6 +175,73 @@ def prepare_composite_panel(src_image: Path, out_img: Path, target_w: int = 1080
         return (target_w, target_h)
 
 
+def _auto_trim_margins(im: Image.Image) -> Image.Image:
+    """Trims solid white or near-black outer comic borders so full-bleed crops stay pure art."""
+    import numpy as np
+    arr = np.asarray(im)
+    h, w = arr.shape[:2]
+    if h < 100 or w < 100:
+        return im
+    gray = arr.mean(axis=2)
+    # Rows/cols that are neither mostly solid white (>240) nor mostly solid black (<15)
+    row_mean = gray.mean(axis=1)
+    row_std = gray.std(axis=1)
+    valid_rows = np.where((row_std > 12) | ((row_mean > 20) & (row_mean < 236)))[0]
+    col_mean = gray.mean(axis=0)
+    col_std = gray.std(axis=0)
+    valid_cols = np.where((col_std > 12) | ((col_mean > 20) & (col_mean < 236)))[0]
+    if len(valid_rows) > h * 0.4 and len(valid_cols) > w * 0.4:
+        y0, y1 = int(valid_rows[0]), int(valid_rows[-1]) + 1
+        x0, x1 = int(valid_cols[0]), int(valid_cols[-1]) + 1
+        return im.crop((x0, y0, x1, y1))
+    return im
+
+
+def prepare_full_bleed_panel(
+    src_image: Path,
+    out_img: Path,
+    crop_box: tuple[float, float, float, float] | None = None,
+    target_w: int = 1080,
+    target_h: int = 1920,
+) -> tuple[int, int]:
+    """
+    Replicates the Top #1-#10 (98K-439K views) 9:16 FULL-BLEED look:
+    - Crops to exact panel box (x0, y0, x1, y1) if provided, strips white/black comic borders
+    - Scales using Lanczos to COVER 1080x1920 edge-to-edge (ZERO blurry borders or bars)
+    - Applies crisp 4K HDR Contrast + Vibrance + Sharpness
+    """
+    with Image.open(src_image) as raw:
+        im = raw.convert("RGB")
+        w, h = im.size
+        if crop_box is not None:
+            x0, y0, x1, y1 = crop_box
+            cx0 = max(0, min(w - 10, int(round(x0 * w))))
+            cy0 = max(0, min(h - 10, int(round(y0 * h))))
+            cx1 = max(cx0 + 10, min(w, int(round(x1 * w))))
+            cy1 = max(cy0 + 10, min(h, int(round(y1 * h))))
+            im = im.crop((cx0, cy0, cx1, cy1))
+        else:
+            im = _auto_trim_margins(im)
+
+        cw, ch = im.size
+        scale = max(target_w / cw, target_h / ch)
+        nw, nh = max(target_w, int(round(cw * scale))), max(target_h, int(round(ch * scale)))
+        fg = im.resize((nw, nh), Image.Resampling.LANCZOS)
+
+        # Center horizontally; slightly favor upper-middle (42%) to preserve faces/heads
+        left = max(0, (nw - target_w) // 2)
+        top = max(0, int(round((nh - target_h) * 0.42)))
+        fg = fg.crop((left, top, left + target_w, top + target_h))
+
+        fg = ImageEnhance.Contrast(fg).enhance(1.16)
+        fg = ImageEnhance.Color(fg).enhance(1.20)
+        fg = ImageEnhance.Sharpness(fg).enhance(1.38)
+
+        out_img.parent.mkdir(parents=True, exist_ok=True)
+        fg.save(out_img, "JPEG", quality=93)
+        return (target_w, target_h)
+
+
 class FilmCraftClient:
     """Persistent stdio JSON-RPC client for filmcraft-cli mcp."""
 
@@ -413,16 +480,22 @@ def assemble_filmcraft_reel(
     bitrate_kbps: int = 6000,
     single_layer: bool = False,
     bitrate_mode: str | None = None,
+    viral_fullscreen: bool = False,
 ) -> float:
     """
     Builds and exports a full 1080x1920 @ 60fps FilmCraft sequence with GPU acceleration.
-    When single_layer=True, pre-bakes atmospheric BG + HDR FG into one 1080x1920 V1 track
-    with cohesive Ken Burns motion, cutting FilmCraft GPU export time significantly.
+    - single_layer=True: pre-bakes 1080x1920 frames on V1 for 2.5-3.2x faster GPU export.
+    - viral_fullscreen=True: Top #1 (439K) style — 9:16 edge-to-edge panel crops (zero blur bars),
+      1-2 word centered Impact Italic subtitles (White + Bright Yellow #FFFF00), no top pill card.
     """
     work_dir = Path(work_dir)
     work_dir.mkdir(parents=True, exist_ok=True)
     output_mp4 = Path(output_mp4)
     output_mp4.parent.mkdir(parents=True, exist_ok=True)
+
+    if viral_fullscreen:
+        single_layer = True
+        hook_text = None
 
     if music_bed is None:
         music_bed = PROJECT_ROOT / "assets" / "audio" / "music_bed.mp3"
@@ -434,12 +507,18 @@ def assemble_filmcraft_reel(
     total_dur = max(total_narration_dur, scene_sum)
     total_frames = int(round(total_dur * 60.0))
 
-    # Pre-bake BG & FG layers once (0.5s total) for blazing fast 60fps GPU export
+    # Pre-bake panel layers once (~0.5s total) for blazing fast 60fps GPU export
     layers_dir = work_dir / "layers"
     bg_paths = []
     fg_paths = []
     fg_dims = []
-    if single_layer:
+    if viral_fullscreen:
+        for idx, sc in enumerate(scene_items):
+            fb_p = layers_dir / f"full_{idx+1:02d}.jpg"
+            dims = prepare_full_bleed_panel(Path(sc["image"]), fb_p, crop_box=sc.get("crop"))
+            fg_paths.append(str(fb_p.resolve()))
+            fg_dims.append(dims)
+    elif single_layer:
         for idx, sc in enumerate(scene_items):
             comp_p = layers_dir / f"comp_{idx+1:02d}.jpg"
             dims = prepare_composite_panel(Path(sc["image"]), comp_p)
@@ -468,9 +547,13 @@ def assemble_filmcraft_reel(
         media_to_import.append(str(Path(sfx_transition).resolve()))
 
     transitions_cycle = ["page_turn", "cross_zoom", "whip", "page_peel", "flash"]
-    karaoke_beats = _group_karaoke_phrases(words_timing, max_words=3, max_chars=22)
+    karaoke_beats = _group_karaoke_phrases(
+        words_timing,
+        max_words=2 if viral_fullscreen else 3,
+        max_chars=15 if viral_fullscreen else 22,
+    )
 
-    print(f"[FilmCraft GPU] Ensamblando '{seq_name}' ({len(scene_items)} viñetas, {len(karaoke_beats)} beats karaoke, {total_dur:.2f}s, 1L={single_layer})...")
+    print(f"[FilmCraft GPU] Ensamblando '{seq_name}' ({len(scene_items)} viñetas, {len(karaoke_beats)} beats karaoke, {total_dur:.2f}s, 1L={single_layer}, viral9:16={viral_fullscreen})...")
 
     with FilmCraftClient() as fc:
         # Enable GPU renderer before creating/rendering sequence
@@ -609,7 +692,7 @@ def assemble_filmcraft_reel(
                         "edge": "out",
                         "align": "center",
                         "effect": trans_fx,
-                        "frames": 24,
+                        "frames": 16 if viral_fullscreen else 24,
                     },
                 )
             except Exception as te:
@@ -622,7 +705,7 @@ def assemble_filmcraft_reel(
                 "timeline.place",
                 {"item": music_item_id, "track": "A2", "time": 0, "duration": frames_to_ticks(cur_frame)},
             )["clips"][0]
-            fc.cmd("clip.audioGain", {"clips": [a_bgm], "mode": "set", "db": -18.5})
+            fc.cmd("clip.audioGain", {"clips": [a_bgm], "mode": "set", "db": -17.0 if viral_fullscreen else -18.5})
 
         if has_sfx and sfx_item_id:
             sfx_clips = []
@@ -637,6 +720,10 @@ def assemble_filmcraft_reel(
                 fc.cmd("clip.audioGain", {"clips": sfx_clips, "mode": "set", "db": -7.5})
 
         # Place Master Karaoke Subtitles
+        sub_y = 1000 if viral_fullscreen else 1480
+        sub_sz = 90 if viral_fullscreen else 76
+        sub_stroke = 14 if viral_fullscreen else 12
+        active_color = "#FFFF00" if viral_fullscreen else "#EA8DF0"
         for beat in karaoke_beats:
             if beat["start_frame"] >= cur_frame:
                 continue
@@ -648,8 +735,8 @@ def assemble_filmcraft_reel(
                 "graphics.newText",
                 {
                     "text": beat["full_text"],
-                    "position": [540, 1480],
-                    "size": 76,
+                    "position": [540, sub_y],
+                    "size": sub_sz,
                     "font": "Impact",
                     "seconds": dur_f / 60.0,
                     "track": sub_track_idx,
@@ -667,11 +754,22 @@ def assemble_filmcraft_reel(
                         "fill_color": "#FFFFFF",
                         "stroke": True,
                         "stroke_color": "#000000",
-                        "stroke_width": 12,
+                        "stroke_width": sub_stroke,
                         "shadow": True,
                     },
                 },
             )
+            if viral_fullscreen:
+                fc.cmd(
+                    "graphics.setCharStyle",
+                    {
+                        "clip": sub_clip,
+                        "layer": 0,
+                        "start": 0,
+                        "end": len(beat["full_text"]),
+                        "style": {"italic": True},
+                    },
+                )
             fc.cmd(
                 "graphics.setCharStyle",
                 {
@@ -679,7 +777,7 @@ def assemble_filmcraft_reel(
                     "layer": 0,
                     "start": beat["hi_start"],
                     "end": beat["hi_end"],
-                    "style": {"color": "#EA8DF0"},
+                    "style": {"color": active_color, "italic": viral_fullscreen},
                 },
             )
 
