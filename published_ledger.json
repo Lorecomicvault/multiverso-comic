@@ -11591,5 +11591,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_67_flash_rebirth_corredor_negro",
+    "title": "¡La Maldición del Corredor Negro! Cuando Barry Allen Llevaba la Muerte ⚡💀",
+    "description": "Al escapar de la Fuerza de la Velocidad en Flash: Rebirth, Barry Allen fue maldecido para convertirse en el nuevo Black Flash.",
+    "hashtags": "#Flash #BarryAllen #FlashRebirth #DCComics #Velocistas #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/067_fc_flash_rebirth_corredor_negro/video.mp4",
+    "timestamp": "2026-12-20 00:04:28",
+    "social_links": {
+      "facebook": "1030625032836768",
+      "instagram": "https://www.instagram.com/reel/DhJkl9fgDW4/",
+      "tiktok": "6b271b7c544619e160ce865f",
+      "youtube": "6b271b8a425e7504c46b773c"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
