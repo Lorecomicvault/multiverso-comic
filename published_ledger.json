@@ -11655,5 +11655,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_71_injustice_muerte_nightwing_arkham",
+    "title": "¡El Accidente Más Trágico de DC! El Día Que Damian Wayne Mató a Dick Grayson 🦇💔",
+    "description": "En Injustice Año Uno, un motín en Arkham desató una pelea mortal entre hermanos: Damian Wayne lanzó su bastón sin saber que Dick Grayson caería para siempre.",
+    "hashtags": "#Nightwing #Batman #Injustice #DamianWayne #DCComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/071_fc_injustice_muerte_nightwing_arkham/video.mp4",
+    "timestamp": "2026-12-20 21:04:08",
+    "social_links": {
+      "facebook": "1801782450908095",
+      "instagram": "https://www.instagram.com/reel/DhL0tVchYvA/",
+      "tiktok": "6b2842ba0a2e7b2b42985bb9",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
