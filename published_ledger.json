@@ -11623,5 +11623,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_69_injustice_joker_trampa_metropolis",
+    "title": "¡La Trampa Más Cruel del Joker Que Destruyó Metrópolis y a Superman! 🃏💥",
+    "description": "Cansado de perder contra Batman, el Joker drogó a Superman con toxina del miedo y conectó una bomba nuclear al corazón de Lois Lane.",
+    "hashtags": "#Joker #Superman #Injustice #Batman #DCComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/069_fc_injustice_joker_trampa_metropolis/video.mp4",
+    "timestamp": "2026-12-20 10:04:02",
+    "social_links": {
+      "facebook": "1024714647371107",
+      "instagram": "https://www.instagram.com/reel/DhKpLsLhNJD/",
+      "tiktok": "6b27a8038853afb10b2296b9",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
