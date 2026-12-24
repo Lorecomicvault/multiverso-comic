@@ -52,8 +52,21 @@ def _imgs(p: Path) -> list[Path]:
     )
 
 
+def _ensure_voicebox_alive():
+    try:
+        r = requests.get(f"{VOICEBOX_URL}/health", timeout=2)
+        if r.status_code == 200:
+            return
+    except Exception:
+        pass
+    print("  [Voicebox Watchdog] Servidor caído — reiniciando daemon CUDA...", flush=True)
+    subprocess.run(["powershell", "-Command", "Stop-Process -Name voicebox-server-cuda -Force -ErrorAction SilentlyContinue"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    time.sleep(2.0)
+    subprocess.run([sys.executable, str(PROJECT_ROOT / "scripts" / "start_voicebox_daemon.py")], check=True)
+
+
 def synthesize_voicebox_urgent(text: str, out_wav: Path, profile_id: str, is_last: bool = False) -> Path:
-    """Synthesizes Voicebox 0.6B ES with crisp silence trimming so WPM hits urgent 170-185 WPM."""
+    """Synthesizes Voicebox 0.6B ES with crisp silence trimming & auto-restart watchdog."""
     out_wav.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "profile_id": profile_id,
@@ -64,13 +77,14 @@ def synthesize_voicebox_urgent(text: str, out_wav: Path, profile_id: str, is_las
     }
     tail_pad = 0.22 if is_last else 0.04
     for attempt in range(1, 6):
+        _ensure_voicebox_alive()
         for _ in range(60):
             try:
                 act = requests.get(f"{VOICEBOX_URL}/tasks/active", timeout=5)
                 if act.status_code == 200 and not act.json().get("generations"):
                     break
             except Exception:
-                pass
+                break
             time.sleep(1.5)
         try:
             r = requests.post(f"{VOICEBOX_URL}/generate", json=payload, timeout=25)
@@ -80,18 +94,18 @@ def synthesize_voicebox_urgent(text: str, out_wav: Path, profile_id: str, is_las
             gid = r.json()["id"]
         except Exception as e:
             print(f"  [Voicebox Conn Error] {e} (intento {attempt})", flush=True)
-            time.sleep(4)
+            time.sleep(3)
             continue
 
         conn_errs = 0
-        for _ in range(180):
+        for _ in range(240):
             time.sleep(1.0)
             try:
                 h = requests.get(f"{VOICEBOX_URL}/history/{gid}", timeout=10).json()
                 conn_errs = 0
             except Exception:
                 conn_errs += 1
-                if conn_errs >= 5:
+                if conn_errs >= 4:
                     break
                 continue
             if h.get("status") == "completed":

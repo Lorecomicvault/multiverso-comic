@@ -1,0 +1,18 @@
+{
+  "slot": 84,
+  "queue_folder": "084_fc_jla_batman_expulsado_liga_justicia",
+  "id": "fc_84_jla_batman_expulsado_liga_justicia",
+  "title": "¡El Día Que La Liga de la Justicia Votó Para Expulsar a Batman Por Traición! 🦇⚖️",
+  "character": "Batman Torre Babel",
+  "description": "En JLA #46, tras descubrir las trampas mortales contra Aquaman, Flash y Superman diseñadas por Bruce Wayne, la Liga realizó la votación más tensa de DC.",
+  "hashtags": "#Batman #LigaDeLaJusticia #Aquaman #Superman #DCComics #ComicsNarrados #Reels #Shorts",
+  "duration": 39.45,
+  "size_mb": 28.37,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Cómics ZaZooM ~175 WPM)",
+  "voice_mode": "zazoom",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-24 13:14:17"
+}
