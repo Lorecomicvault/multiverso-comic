@@ -1,0 +1,18 @@
+{
+  "slot": 89,
+  "queue_folder": "089_fc_all_star_superman_contra_solaris",
+  "id": "fc_89_all_star_superman_contra_solaris",
+  "title": "¡Lex Luthor y Un Sol Viviente Envenenaron La Tierra... y Superman Se Sacrificó! ☀️⚔️",
+  "character": "Solaris All-Star",
+  "description": "En All-Star Superman #11, el malvado sol viviente Solaris tiñó nuestra estrella de rojo mortal mientras Lex Luthor ejecutaba su plan maestro.",
+  "hashtags": "#Superman #Solaris #LexLuthor #AllStarSuperman #DCComics #ComicsNarrados #Reels #Shorts",
+  "duration": 40.19,
+  "size_mb": 28.94,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Referencia Cómic ~175 WPM)",
+  "voice_mode": "referencia",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-24 13:54:12"
+}
