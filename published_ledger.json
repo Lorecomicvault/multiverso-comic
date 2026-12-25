@@ -11831,5 +11831,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_82_injustice_harley_quinn_green_arrow",
+    "title": "¡Cuando Harley Quinn Hizo Reír a Green Arrow En Plena Guerra de Superman! 🏹🃏",
+    "description": "En Injustice #5, Green Arrow secuestró a Harley Quinn para protegerla de la ira de Superman, desatando el diálogo más gracioso de todo el cómic.",
+    "hashtags": "#HarleyQuinn #GreenArrow #Injustice #DCComics #Batman #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/082_fc_injustice_harley_quinn_green_arrow/video.mp4",
+    "timestamp": "2026-12-25 00:04:16",
+    "social_links": {
+      "facebook": "1800475554380312",
+      "instagram": "https://www.instagram.com/reel/DhWcij0suje/",
+      "tiktok": "6b2db2f11190b2fe845ffad2",
+      "youtube": null
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
