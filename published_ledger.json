@@ -11847,5 +11847,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_83_all_star_mundo_cubico_bizarro",
+    "title": "¡El Planeta Cúbico de Bizarro Donde Ser Héroe Es Un Crimen Mortal! 🟦💥",
+    "description": "En All-Star Superman #7-#8, el Hombre de Acero quedó atrapado en el planeta cúbico Bizarro World, donde su sol azul le drenaba toda la vida.",
+    "hashtags": "#Superman #Bizarro #AllStarSuperman #DCComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/083_fc_all_star_mundo_cubico_bizarro/video.mp4",
+    "timestamp": "2026-12-25 07:04:37",
+    "social_links": {
+      "facebook": "4572173263037449",
+      "instagram": "https://www.instagram.com/reel/DhXMpkwNCBD/",
+      "tiktok": "6b2e15752b0a871074b69a4c",
+      "youtube": "6b2e15846a8dfd2bf7ab22e4"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
