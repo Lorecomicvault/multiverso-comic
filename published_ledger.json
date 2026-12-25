@@ -11863,5 +11863,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_84_jla_batman_expulsado_liga_justicia",
+    "title": "¡El Día Que La Liga de la Justicia Votó Para Expulsar a Batman Por Traición! 🦇⚖️",
+    "description": "En JLA #46, tras descubrir las trampas mortales contra Aquaman, Flash y Superman diseñadas por Bruce Wayne, la Liga realizó la votación más tensa de DC.",
+    "hashtags": "#Batman #LigaDeLaJusticia #Aquaman #Superman #DCComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/084_fc_jla_batman_expulsado_liga_justicia/video.mp4",
+    "timestamp": "2026-12-25 10:04:53",
+    "social_links": {
+      "facebook": "1963378174623958",
+      "instagram": "https://www.instagram.com/reel/DhXhPG2t6gG/",
+      "tiktok": "6b2e3fb43b7750b7ea800a22",
+      "youtube": "6b2e3fc32b0a871074c2dee0"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
