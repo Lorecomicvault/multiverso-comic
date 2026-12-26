@@ -1,0 +1,18 @@
+{
+  "slot": 91,
+  "queue_folder": "091_fc_wwh_hulk_destroza_hulkbuster",
+  "id": "fc_91_wwh_hulk_destroza_hulkbuster",
+  "title": "¡El Día Que World War Hulk Despedazó la Armadura Hulkbuster de Iron Man! 🟢🤖",
+  "character": "Hulk vs Hulkbuster",
+  "description": "Tony Stark construyó la armadura Hulkbuster más avanzada de Marvel para frenar a World War Hulk... y no duró ni un minuto en pie.",
+  "hashtags": "#Hulk #IronMan #Hulkbuster #WorldWarHulk #MarvelComics #ComicsNarrados #Reels #Shorts",
+  "duration": 39.02,
+  "size_mb": 28.81,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Referencia Cómic ~175 WPM)",
+  "voice_mode": "referencia",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-26 15:40:01"
+}
