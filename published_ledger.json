@@ -11975,5 +11975,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_91_wwh_hulk_destroza_hulkbuster",
+    "title": "¡El Día Que World War Hulk Despedazó la Armadura Hulkbuster de Iron Man! 🟢🤖",
+    "description": "Tony Stark construyó la armadura Hulkbuster más avanzada de Marvel para frenar a World War Hulk... y no duró ni un minuto en pie.",
+    "hashtags": "#Hulk #IronMan #Hulkbuster #WorldWarHulk #MarvelComics #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/091_fc_wwh_hulk_destroza_hulkbuster/video.mp4",
+    "timestamp": "2026-12-26 21:04:29",
+    "social_links": {
+      "facebook": "1039486675285186",
+      "instagram": "https://www.instagram.com/reel/DhbRg9uB7Ud/",
+      "tiktok": "6b302bcb08ffecf39ea1c976",
+      "youtube": "6b302bda6a8dfd2bf763e440"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
