@@ -1,0 +1,18 @@
+{
+  "slot": 100,
+  "queue_folder": "100_fc_wwh_hercules_amadeus_ayudan_hulk",
+  "id": "fc_100_wwh_hercules_amadeus_ayudan_hulk",
+  "title": "¡Los Únicos Héroes Que Se Unieron a Hulk Cuando Todo El Mundo Quería Matarlo! 🟢⚡",
+  "character": "Hercules y Amadeus Cho",
+  "description": "En The Incredible Hulk #107-#108, mientras la Tierra entera cazaba a World War Hulk, Hércules y el joven genio Amadeus Cho arriesgaron todo para defenderlo.",
+  "hashtags": "#Hulk #Hercules #WorldWarHulk #MarvelComics #AmadeusCho #ComicsNarrados #Reels #Shorts",
+  "duration": 37.87,
+  "size_mb": 26.88,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Referencia Cómic ~175 WPM)",
+  "voice_mode": "referencia",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-26 17:50:18"
+}

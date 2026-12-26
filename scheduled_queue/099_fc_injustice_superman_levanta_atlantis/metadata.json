@@ -1,0 +1,18 @@
+{
+  "slot": 99,
+  "queue_folder": "099_fc_injustice_superman_levanta_atlantis",
+  "id": "fc_99_injustice_superman_levanta_atlantis",
+  "title": "¡El Día Que Superman Levantó Todo Atlantis y Lo Dejó En Medio Del Desierto! 🌊🏜️",
+  "character": "Superman Atlantis Injustice",
+  "description": "En Injustice #12, para doblegar a Aquaman de una vez por todas, Superman y la Liga arrancaron la ciudad entera de Atlantis del fondo marino hasta el desierto del Sahara.",
+  "hashtags": "#Superman #Aquaman #Injustice #DCComics #Atlantis #ComicsNarrados #Reels #Shorts",
+  "duration": 38.08,
+  "size_mb": 27.2,
+  "video_file": "video.mp4",
+  "thumbnail_file": "thumb.jpg",
+  "format": "filmcraft_top1_9x16_60fps",
+  "voice_profile": "Voicebox 0.6B ES (Narrador Referencia Cómic ~175 WPM)",
+  "voice_mode": "referencia",
+  "editor": "FilmCraft 0.20.1 GPU",
+  "produced_at": "2026-12-26 17:47:18"
+}
