@@ -12103,5 +12103,21 @@
     },
     "status": "published",
     "source": "scheduled_queue"
+  },
+  {
+    "id": "fc_99_injustice_superman_levanta_atlantis",
+    "title": "¡El Día Que Superman Levantó Todo Atlantis y Lo Dejó En Medio Del Desierto! 🌊🏜️",
+    "description": "En Injustice #12, para doblegar a Aquaman de una vez por todas, Superman y la Liga arrancaron la ciudad entera de Atlantis del fondo marino hasta el desierto del Sahara.",
+    "hashtags": "#Superman #Aquaman #Injustice #DCComics #Atlantis #ComicsNarrados #Reels #Shorts",
+    "video_file": "scheduled_queue/099_fc_injustice_superman_levanta_atlantis/video.mp4",
+    "timestamp": "2026-12-28 07:05:39",
+    "social_links": {
+      "facebook": "952159214556892",
+      "instagram": "https://www.instagram.com/reel/Dhe7HPmzlIL/",
+      "tiktok": "6b320a3231208f43e1e5886a",
+      "youtube": "6b320a42ff2c8162dac0397d"
+    },
+    "status": "published",
+    "source": "scheduled_queue"
   }
 ]
